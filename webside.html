@@ -1,1 +1,175 @@
+html = r'''<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Dòng thời gian văn học Việt Nam: tác phẩm, tác giả, bối cảnh và giá trị văn học.">
+<title>Dòng Chảy Văn Học Việt Nam</title>
+<style>
+:root{--ink:#26332e;--muted:#65736c;--paper:#f7f4ed;--card:#fffdf8;--green:#315c4a;--gold:#c08b42;--line:#dcd8ca}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.65;
+    font-kerning: normal;
+    text-rendering: optimizeLegibility}
+header{background:linear-gradient(125deg,#1d3b32,#456b56);color:#fff;padding:64px 22px 52px;text-align:center}
+header .eyebrow{letter-spacing:.22em;text-transform:uppercase;font:600 .75rem Arial,sans-serif;color:#e8c98f}
+h1{font-size:clamp(2.4rem,6vw,4.6rem);line-height:1.08;margin:15px 0;font-weight:500}
+header p{max-width: 680px;
+    margin: 0 auto;
+    color: #e5ebe4;
+    font-size: 1.08rem;
+    font-family: Arial, sans-serif;
+    letter-spacing: normal;
+    word-spacing: normal;
+    text-align: center;}
+nav{position:sticky;top:0;z-index:5;background:#fffdf8ee;backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;gap:9px;justify-content:center;flex-wrap:wrap}
+nav a{font:600 .82rem Arial,sans-serif;color:var(--green);text-decoration:none;padding:7px 11px;border-radius:20px}
+nav a:hover{background:#e9eee8}
+main{max-width:1080px;margin:auto;padding:35px 22px 70px}
+.intro{max-width:780px;margin:0 auto 42px;text-align:center;font-size:1.08rem;color:#4d5b53}
+.intro strong{color:var(--green)}
+.timeline{position:relative}
+.timeline:before{content:"";position:absolute;left:17px;top:8px;bottom:0;width:2px;background:var(--line)}
+.era{position:relative;padding-left:55px;margin:0 0 48px;scroll-margin-top:85px}
+.era:before{content:"";position:absolute;left:9px;top:8px;width:18px;height:18px;border-radius:50%;background:var(--gold);border:4px solid var(--paper);box-shadow:0 0 0 1px var(--gold)}
+.era-head{margin-bottom:17px}
+.period{font:700 .72rem Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:#9a6c2d}
+h2{font-size:clamp(1.55rem,3vw,2.1rem);margin:3px 0;color:var(--green);font-weight:500}
+.context{margin:4px 0 0;color:var(--muted);max-width:820px}
+.works{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.work{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:20px 21px;box-shadow:0 5px 18px #28392b0a}
+.work h3{font-size:1.25rem;color:#263f34;margin:0 0 5px}
+.byline{font:600 .82rem Arial,sans-serif;color:#9a6c2d;margin-bottom:11px}
+.work p{margin:8px 0;font-size:.96rem}
+.work b{color:#344e40}
+.tag{display:inline-block;margin-top:8px;border:1px solid #d8dfd4;color:#496b55;background:#f0f4ee;padding:3px 9px;border-radius:15px;font: .72rem Arial,sans-serif}
+.note{background:#e9eee8;border-left:4px solid var(--green);padding:17px 20px;margin:36px 0;border-radius:0 10px 10px 0;color:#405247}
+footer{background:#203a31;color:#e7eee8;text-align:center;padding:27px 20px;font-size:.9rem}
+footer span{color:#e6c78d}
+.search{max-width:480px;margin:0 auto 28px;display:flex;gap:8px}
+.search input{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:25px;background:#fffdf8;font-size:1rem;outline-color:var(--green)}
+.hidden{display:none}
+@media(max-width:700px){.works{grid-template-columns:1fr}.era{padding-left:43px}.timeline:before{left:13px}.era:before{left:5px}header{padding:48px 18px 40px}}
+@media print{nav,.search{display:none}body{background:white}.work{break-inside:avoid;box-shadow:none}.era{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Từ văn học dân gian đến văn học đương đại</div>
+  <h1>Dòng Chảy<br>Văn Học Việt Nam</h1>
+  <p>Một hành trình qua những trang viết tiêu biểu, nơi lịch sử, con người và tâm hồn Việt Nam được lưu giữ bằng ngôn từ.</p>
+</header>
+<nav aria-label="Điều hướng theo thời kỳ">
+  <a href="#trung-dai">Trung đại</a><a href="#cuoi-le">Thế kỷ XVIII–XIX</a><a href="#dau-xx">Đầu thế kỷ XX</a><a href="#1930">1930–1945</a><a href="#1945">1945–1975</a><a href="#sau-1975">Sau 1975</a>
+</nav>
+<main>
+  <p class="intro"><strong>Văn học là tấm gương của đời sống.</strong> Dòng thời gian dưới đây chọn những tác phẩm có ảnh hưởng lớn, sắp xếp theo tiến trình lịch sử. Mốc thời gian ở một số tác phẩm cổ mang tính ước lệ vì văn bản được lưu truyền, chỉnh lý qua nhiều thế hệ.</p>
+  <div class="search"><input id="search" type="search" placeholder="Tìm tác phẩm, tác giả hoặc chủ đề…" aria-label="Tìm kiếm nội dung"></div>
+  <div class="timeline">
+    <section class="era" id="trung-dai">
+      <div class="era-head"><div class="period">Trước thế kỷ XVIII · Văn học trung đại</div><h2>Nền móng văn học dân tộc</h2>
+      <p class="context">Văn học viết phát triển cùng chữ Hán và chữ Nôm, gắn với tinh thần độc lập, đạo lý, thiên nhiên và đời sống nhân dân. Văn học dân gian tiếp tục được sáng tạo, truyền miệng qua ca dao, tục ngữ, truyện cổ tích và truyền thuyết.</p></div>
+      <div class="works">
+        <article class="work"><h3>Nam quốc sơn hà</h3><div class="byline">Tương truyền gắn với Lý Thường Kiệt · Thế kỷ XI</div>
+          <p><b>Thể loại:</b> Thơ thất ngôn tứ tuyệt, viết bằng chữ Hán.</p><p><b>Nội dung:</b> Khẳng định chủ quyền lãnh thổ và ý chí bảo vệ đất nước trước quân xâm lược.</p><p><b>Bối cảnh:</b> Thường được gắn với cuộc kháng chiến chống Tống thời nhà Lý.</p><p><b>Giá trị:</b> Được xem là một tuyên ngôn độc lập sớm, thể hiện ý thức quốc gia mạnh mẽ.</p><span class="tag">Yêu nước · Chủ quyền</span></article>
+        <article class="work"><h3>Hịch tướng sĩ</h3><div class="byline">Trần Quốc Tuấn · Khoảng thế kỷ XIII</div>
+          <p><b>Thể loại:</b> Hịch, văn nghị luận trung đại.</p><p><b>Nội dung:</b> Khơi dậy lòng yêu nước, nỗi nhục mất nước và trách nhiệm của tướng sĩ trước vận mệnh dân tộc.</p><p><b>Bối cảnh:</b> Ra đời trong thời kỳ nhà Trần chuẩn bị và tiến hành kháng chiến chống quân Nguyên – Mông.</p><p><b>Giá trị:</b> Lập luận sắc bén, cảm xúc mãnh liệt; kết hợp lý lẽ với lời kêu gọi hành động.</p><span class="tag">Hào khí Đông A</span></article>
+        <article class="work"><h3>Bình Ngô đại cáo</h3><div class="byline">Nguyễn Trãi · 1428</div>
+          <p><b>Thể loại:</b> Cáo, viết bằng chữ Hán.</p><p><b>Nội dung:</b> Tuyên bố thắng lợi của cuộc khởi nghĩa Lam Sơn, tố cáo tội ác giặc Minh và khẳng định nền độc lập Đại Việt.</p><p><b>Bối cảnh:</b> Được công bố sau khi nghĩa quân Lam Sơn giành thắng lợi, mở ra triều Lê sơ.</p><p><b>Giá trị:</b> Tác phẩm kết tinh tư tưởng nhân nghĩa, quan niệm về quốc gia và niềm tự hào dân tộc.</p><span class="tag">Nhân nghĩa · Độc lập</span></article>
+        <article class="work"><h3>Truyện Kiều</h3><div class="byline">Nguyễn Du · Đầu thế kỷ XIX (thường định niên đại khoảng 1805–1809)</div>
+          <p><b>Thể loại:</b> Truyện thơ Nôm, 3.254 câu lục bát.</p><p><b>Nội dung:</b> Cuộc đời lưu lạc của Thúy Kiều, người con gái tài sắc phải hy sinh hạnh phúc để cứu gia đình.</p><p><b>Bối cảnh:</b> Xã hội phong kiến nhiều bất công; tác phẩm tiếp thu cốt truyện từ tiểu thuyết Trung Quốc nhưng sáng tạo sâu sắc bằng tiếng Việt.</p><p><b>Giá trị:</b> Đề cao quyền sống, tình yêu, nhân phẩm; đạt đỉnh cao nghệ thuật ngôn ngữ và miêu tả tâm lý.</p><p><b>Tác giả:</b> Nguyễn Du (1765–1820), đại thi hào dân tộc, quê Tiên Điền, Nghi Xuân, Hà Tĩnh.</p><span class="tag">Nhân đạo · Truyện thơ Nôm</span></article>
+      </div>
+    </section>
+    <section class="era" id="cuoi-le">
+      <div class="era-head"><div class="period">Thế kỷ XVIII–XIX · Cuối thời trung đại</div><h2>Tiếng nói cá nhân và thân phận con người</h2>
+      <p class="context">Trong xã hội phong kiến biến động, nhiều tác giả cất lên tiếng nói phản tỉnh, thương cảm cho người phụ nữ, người dân nghèo và những kiếp người nhỏ bé.</p></div>
+      <div class="works">
+        <article class="work"><h3>Chinh phụ ngâm</h3><div class="byline">Nguyên tác: Đặng Trần Côn · Bản diễn Nôm thường gắn với Đoàn Thị Điểm · Thế kỷ XVIII</div>
+          <p><b>Thể loại:</b> Ngâm khúc; bản Nôm phổ biến viết theo thể song thất lục bát.</p><p><b>Nội dung:</b> Nỗi cô đơn, nhớ thương và khát vọng đoàn tụ của người vợ có chồng ra trận.</p><p><b>Bối cảnh:</b> Chiến tranh và những cuộc binh đao kéo dài khiến gia đình ly tán.</p><p><b>Giá trị:</b> Tiếng nói nhân đạo phản ánh hậu quả chiến tranh đối với đời sống riêng tư, đặc biệt là người phụ nữ.</p><span class="tag">Thân phận phụ nữ · Phản chiến</span></article>
+        <article class="work"><h3>Bánh trôi nước</h3><div class="byline">Hồ Xuân Hương · Cuối thế kỷ XVIII – đầu XIX</div>
+          <p><b>Thể loại:</b> Thơ Nôm Đường luật, thất ngôn tứ tuyệt.</p><p><b>Nội dung:</b> Mượn hình ảnh chiếc bánh trôi để nói về vẻ đẹp, phẩm chất và số phận người phụ nữ.</p><p><b>Bối cảnh:</b> Xã hội chịu ảnh hưởng nặng nề của lễ giáo và quan niệm trọng nam khinh nữ.</p><p><b>Giá trị:</b> Ngôn ngữ dân gian giàu sức gợi; vừa tự ý thức về giá trị bản thân, vừa kín đáo phản kháng bất công.</p><p><b>Tác giả:</b> Hồ Xuân Hương, nữ sĩ nổi bật với thơ Nôm sắc sảo, thường được gọi là “Bà chúa thơ Nôm”.</p><span class="tag">Nữ quyền · Thơ Nôm</span></article>
+        <article class="work"><h3>Qua Đèo Ngang</h3><div class="byline">Bà Huyện Thanh Quan · Thế kỷ XIX</div>
+          <p><b>Thể loại:</b> Thất ngôn bát cú Đường luật.</p><p><b>Nội dung:</b> Cảnh Đèo Ngang lúc chiều tà gợi nỗi cô đơn, hoài cổ và nhớ nước thương nhà.</p><p><b>Bối cảnh:</b> Gắn với hành trình vào kinh đô Huế của nữ sĩ.</p><p><b>Giá trị:</b> Bút pháp tả cảnh ngụ tình tinh tế, sử dụng phép đối và nhịp thơ trang nhã.</p><span class="tag">Thiên nhiên · Hoài cổ</span></article>
+        <article class="work"><h3>Văn tế nghĩa sĩ Cần Giuộc</h3><div class="byline">Nguyễn Đình Chiểu · 1861</div>
+          <p><b>Thể loại:</b> Văn tế, viết bằng chữ Nôm.</p><p><b>Nội dung:</b> Ca ngợi những người nông dân áo vải đứng lên chống thực dân Pháp và bày tỏ niềm tiếc thương họ.</p><p><b>Bối cảnh:</b> Nghĩa sĩ Cần Giuộc hy sinh trong cuộc tập kích quân Pháp tại đồn Cần Giuộc năm 1861.</p><p><b>Giá trị:</b> Dựng tượng đài bi tráng về người nông dân nghĩa sĩ; kết hợp chất hiện thực, trữ tình và sử thi.</p><p><b>Tác giả:</b> Nguyễn Đình Chiểu (1822–1888), nhà thơ mù giàu lòng yêu nước, quê Gia Định.</p><span class="tag">Yêu nước · Bi tráng</span></article>
+      </div>
+    </section>
+    <section class="era" id="dau-xx">
+      <div class="era-head"><div class="period">Đầu thế kỷ XX – 1930</div><h2>Giao thời và hiện đại hóa</h2>
+      <p class="context">Chữ Quốc ngữ, báo chí, nhà in và các tư tưởng mới góp phần hình thành diện mạo văn học hiện đại. Văn xuôi quốc ngữ phát triển, đề tài xã hội và ý thức cá nhân ngày càng rõ nét.</p></div>
+      <div class="works">
+        <article class="work"><h3>Tắt đèn</h3><div class="byline">Ngô Tất Tố · 1939</div>
+          <p><b>Thể loại:</b> Tiểu thuyết hiện thực.</p><p><b>Nội dung:</b> Chị Dậu tìm mọi cách cứu chồng khỏi sưu thuế, qua đó phơi bày cảnh khốn cùng của nông dân.</p><p><b>Bối cảnh:</b> Nông thôn Việt Nam dưới chế độ thực dân nửa phong kiến, với sưu thuế và cường hào áp bức.</p><p><b>Giá trị:</b> Giá trị hiện thực và nhân đạo sâu sắc; xây dựng nhân vật chị Dậu giàu sức sống.</p><p><b>Tác giả:</b> Ngô Tất Tố (1893–1954), nhà văn, nhà báo, nhà nghiên cứu văn hóa quê Bắc Ninh.</p><span class="tag">Hiện thực · Nông thôn</span></article>
+        <article class="work"><h3>Số đỏ</h3><div class="byline">Vũ Trọng Phụng · Đăng báo 1936, in thành sách 1938</div>
+          <p><b>Thể loại:</b> Tiểu thuyết trào phúng.</p><p><b>Nội dung:</b> Xuân Tóc Đỏ từ kẻ lang thang trở thành nhân vật được tầng lớp thượng lưu tung hô, qua đó phơi bày xã hội trưởng giả lố lăng.</p><p><b>Bối cảnh:</b> Đời sống đô thị Việt Nam thời thuộc địa, khi các phong trào “Âu hóa” bị biến dạng thành trò khoe mẽ.</p><p><b>Giá trị:</b> Nghệ thuật trào phúng sắc bén, tình huống nghịch lý và khả năng khái quát xã hội.</p><p><b>Tác giả:</b> Vũ Trọng Phụng (1912–1939), cây bút hiện thực nổi bật của văn học Việt Nam trước 1945.</p><span class="tag">Trào phúng · Đô thị</span></article>
+      </div>
+    </section>
+    <section class="era" id="1930">
+      <div class="era-head"><div class="period">1930–1945 · Văn học hiện đại trước Cách mạng</div><h2>Đổi mới nghệ thuật, khám phá con người</h2>
+      <p class="context">Phong trào Thơ mới đổi mới mạnh mẽ tiếng thơ; văn xuôi hiện thực và lãng mạn mở rộng khả năng khám phá cá nhân, xã hội và những bi kịch tinh thần.</p></div>
+      <div class="works">
+        <article class="work"><h3>Vội vàng</h3><div class="byline">Xuân Diệu · In trong tập Thơ thơ (1938)</div>
+          <p><b>Thể loại:</b> Thơ trữ tình, thuộc phong trào Thơ mới.</p><p><b>Nội dung:</b> Khát vọng níu giữ vẻ đẹp trần thế, tận hưởng tuổi trẻ và sống mãnh liệt trước bước đi của thời gian.</p><p><b>Bối cảnh:</b> Cái tôi cá nhân được giải phóng trong đời sống văn học đầu thế kỷ XX.</p><p><b>Giá trị:</b> Nhịp thơ sôi nổi, hình ảnh mới lạ và quan niệm sống tích cực, tha thiết với cuộc đời.</p><p><b>Tác giả:</b> Xuân Diệu (1916–1985), một gương mặt tiêu biểu của phong trào Thơ mới, thường được gọi là “nhà thơ mới nhất trong các nhà thơ mới”.</p><span class="tag">Thơ mới · Tuổi trẻ</span></article>
+        <article class="work"><h3>Chí Phèo</h3><div class="byline">Nam Cao · 1941</div>
+          <p><b>Thể loại:</b> Truyện ngắn hiện thực.</p><p><b>Nội dung:</b> Chí Phèo từ người nông dân lương thiện bị đẩy vào con đường tha hóa, rồi khao khát trở lại làm người.</p><p><b>Bối cảnh:</b> Làng quê trước Cách mạng, nơi cường hào và định kiến xã hội chặn đứng con đường sống của người nghèo.</p><p><b>Giá trị:</b> Đặt ra bi kịch bị cự tuyệt quyền làm người; nghệ thuật phân tích tâm lý và ngôn ngữ nhân vật đặc sắc.</p><p><b>Tác giả:</b> Nam Cao (1915–1951), nhà văn hiện thực nhân đạo, quê Hà Nam (nay thuộc Ninh Bình).</p><span class="tag">Bi kịch con người · Nhân đạo</span></article>
+        <article class="work"><h3>Hai đứa trẻ</h3><div class="byline">Thạch Lam · 1938</div>
+          <p><b>Thể loại:</b> Truyện ngắn trữ tình.</p><p><b>Nội dung:</b> Qua một phố huyện nghèo và chuyến tàu đêm, tác phẩm gợi nỗi buồn, sự tù đọng cùng khát vọng mơ hồ về một thế giới khác.</p><p><b>Bối cảnh:</b> Đời sống bình lặng, thiếu thốn ở những phố huyện nhỏ trước Cách mạng.</p><p><b>Giá trị:</b> Truyện ít biến cố, giàu chất thơ; thể hiện niềm cảm thương kín đáo với những kiếp người bé nhỏ.</p><p><b>Tác giả:</b> Thạch Lam (1910–1942), thành viên Tự lực văn đoàn, nổi bật với văn phong nhẹ nhàng, tinh tế.</p><span class="tag">Trữ tình · Phố huyện</span></article>
+        <article class="work"><h3>Lão Hạc</h3><div class="byline">Nam Cao · 1943</div>
+          <p><b>Thể loại:</b> Truyện ngắn hiện thực.</p><p><b>Nội dung:</b> Lão Hạc nghèo khổ, thương con, cố giữ mảnh vườn và lòng tự trọng trong hoàn cảnh bế tắc.</p><p><b>Bối cảnh:</b> Nông thôn nghèo trước Cách mạng tháng Tám.</p><p><b>Giá trị:</b> Ca ngợi nhân phẩm người nông dân; cho thấy cái nhìn cảm thông và chiều sâu đạo đức của Nam Cao.</p><span class="tag">Nhân phẩm · Tình phụ tử</span></article>
+      </div>
+    </section>
+    <section class="era" id="1945">
+      <div class="era-head"><div class="period">1945–1975 · Văn học kháng chiến</div><h2>Đất nước, nhân dân và lý tưởng thời đại</h2>
+      <p class="context">Hai cuộc kháng chiến chống Pháp và chống Mỹ trở thành mạch cảm hứng lớn. Văn học hướng về cộng đồng, người lính, người lao động và vẻ đẹp của con người trong chiến đấu, xây dựng cuộc sống.</p></div>
+      <div class="works">
+        <article class="work"><h3>Đồng chí</h3><div class="byline">Chính Hữu · 1948</div>
+          <p><b>Thể loại:</b> Thơ tự do.</p><p><b>Nội dung:</b> Tình đồng đội của những người lính xuất thân từ nông dân, cùng chia sẻ gian lao và lý tưởng chiến đấu.</p><p><b>Bối cảnh:</b> Sáng tác sau khi tác giả tham gia chiến dịch Việt Bắc trong kháng chiến chống Pháp.</p><p><b>Giá trị:</b> Hình ảnh giản dị, cô đọng; khắc họa vẻ đẹp tình đồng chí từ những điều bình thường.</p><p><b>Tác giả:</b> Chính Hữu (1926–2007), nhà thơ trưởng thành trong quân đội.</p><span class="tag">Người lính · Tình đồng đội</span></article>
+        <article class="work"><h3>Tây Tiến</h3><div class="byline">Quang Dũng · 1948</div>
+          <p><b>Thể loại:</b> Thơ tự do, giàu cảm hứng lãng mạn và bi tráng.</p><p><b>Nội dung:</b> Nỗi nhớ đoàn quân Tây Tiến, thiên nhiên miền Tây và vẻ đẹp hào hoa, can trường của người lính.</p><p><b>Bối cảnh:</b> Tác giả từng tham gia đoàn quân Tây Tiến hoạt động ở vùng biên giới Việt – Lào.</p><p><b>Giá trị:</b> Kết hợp chất hiện thực với cảm hứng lãng mạn; dựng nên tượng đài người lính trẻ.</p><p><b>Tác giả:</b> Quang Dũng (1921–1988), nhà thơ, họa sĩ và nhạc sĩ.</p><span class="tag">Bi tráng · Lãng mạn</span></article>
+        <article class="work"><h3>Việt Bắc</h3><div class="byline">Tố Hữu · 1954</div>
+          <p><b>Thể loại:</b> Thơ lục bát.</p><p><b>Nội dung:</b> Cuộc đối đáp giữa người đi và người ở, gợi nhớ nghĩa tình cách mạng, thiên nhiên và con người Việt Bắc.</p><p><b>Bối cảnh:</b> Sáng tác khi các cơ quan Trung ương rời chiến khu Việt Bắc về Hà Nội sau thắng lợi Điện Biên Phủ.</p><p><b>Giá trị:</b> Kết hợp chất trữ tình chính trị với âm hưởng ca dao, thể hiện đạo lý thủy chung.</p><p><b>Tác giả:</b> Tố Hữu (1920–2002), nhà thơ tiêu biểu của thơ ca cách mạng Việt Nam.</p><span class="tag">Ân tình cách mạng</span></article>
+        <article class="work"><h3>Vợ nhặt</h3><div class="byline">Kim Lân · Viết sau 1945, in trong tập Con chó xấu xí (1962)</div>
+          <p><b>Thể loại:</b> Truyện ngắn.</p><p><b>Nội dung:</b> Giữa nạn đói, Tràng “nhặt” được vợ; trong cảnh khốn cùng, tình người và niềm hy vọng vẫn nảy nở.</p><p><b>Bối cảnh:</b> Nạn đói năm 1945 ở miền Bắc Việt Nam.</p><p><b>Giá trị:</b> Tố cáo thảm cảnh đói nghèo, đồng thời phát hiện khát vọng sống và tình thương của người lao động.</p><p><b>Tác giả:</b> Kim Lân (1920–2007), nhà văn chuyên viết về nông thôn và người nông dân Bắc Bộ.</p><span class="tag">Nạn đói 1945 · Tình người</span></article>
+        <article class="work"><h3>Những đứa con trong gia đình</h3><div class="byline">Nguyễn Thi · 1966</div>
+          <p><b>Thể loại:</b> Truyện ngắn.</p><p><b>Nội dung:</b> Câu chuyện gia đình Chiến và Việt, nơi truyền thống yêu nước được tiếp nối qua nhiều thế hệ.</p><p><b>Bối cảnh:</b> Kháng chiến chống Mỹ ở Nam Bộ.</p><p><b>Giá trị:</b> Nghệ thuật trần thuật qua dòng hồi ức; khắc họa sức mạnh truyền thống gia đình và lòng yêu nước.</p><p><b>Tác giả:</b> Nguyễn Thi (1928–1968), nhà văn gắn bó sâu sắc với con người và chiến trường Nam Bộ.</p><span class="tag">Gia đình · Truyền thống</span></article>
+        <article class="work"><h3>Chiếc lược ngà</h3><div class="byline">Nguyễn Quang Sáng · 1966</div>
+          <p><b>Thể loại:</b> Truyện ngắn.</p><p><b>Nội dung:</b> Tình cha con sâu nặng giữa ông Sáu và bé Thu bị chia cắt bởi chiến tranh.</p><p><b>Bối cảnh:</b> Cuộc kháng chiến chống Mỹ ở Nam Bộ.</p><p><b>Giá trị:</b> Khẳng định tình cảm gia đình bền chặt; tình huống truyện cảm động, chi tiết chiếc lược mang ý nghĩa biểu tượng.</p><p><b>Tác giả:</b> Nguyễn Quang Sáng (1932–2014), nhà văn quê An Giang, có nhiều sáng tác về Nam Bộ.</p><span class="tag">Tình phụ tử · Chiến tranh</span></article>
+      </div>
+    </section>
+    <section class="era" id="sau-1975">
+      <div class="era-head"><div class="period">Từ 1975 đến nay · Văn học đương đại</div><h2>Nhìn lại lịch sử, mở rộng thế giới nội tâm</h2>
+      <p class="context">Sau thống nhất, văn học từng bước chuyển từ cảm hứng sử thi sang cái nhìn đa chiều về đời sống. Công cuộc Đổi mới từ năm 1986 khuyến khích tiếng nói cá nhân, suy tư về ký ức, đạo đức và những biến chuyển xã hội.</p></div>
+      <div class="works">
+        <article class="work"><h3>Mùa lá rụng trong vườn</h3><div class="byline">Ma Văn Kháng · 1985</div>
+          <p><b>Thể loại:</b> Tiểu thuyết.</p><p><b>Nội dung:</b> Những biến động trong một gia đình Hà Nội khi các giá trị truyền thống va chạm với đổi thay của đời sống.</p><p><b>Bối cảnh:</b> Xã hội Việt Nam trong giai đoạn chuyển mình trước và quanh thời kỳ Đổi mới.</p><p><b>Giá trị:</b> Khám phá quan hệ gia đình, đạo lý và sự thích nghi của con người trước biến động xã hội.</p><p><b>Tác giả:</b> Ma Văn Kháng (sinh năm 1936), nhà văn có nhiều sáng tác về miền núi và đời sống đô thị.</p><span class="tag">Gia đình · Đổi thay xã hội</span></article>
+        <article class="work"><h3>Tướng về hưu</h3><div class="byline">Nguyễn Huy Thiệp · 1987</div>
+          <p><b>Thể loại:</b> Truyện ngắn.</p><p><b>Nội dung:</b> Một vị tướng trở về đời sống gia đình và đối diện với những khác biệt về giá trị, lối sống.</p><p><b>Bối cảnh:</b> Không khí đổi mới văn học cuối thập niên 1980, khi nhiều vấn đề đời thường được nhìn nhận thẳng thắn hơn.</p><p><b>Giá trị:</b> Gợi suy ngẫm về đạo đức, gia đình và khoảng cách giữa lý tưởng với thực tế.</p><p><b>Tác giả:</b> Nguyễn Huy Thiệp (1950–2021), cây bút truyện ngắn có ảnh hưởng trong văn học Việt Nam đương đại.</p><span class="tag">Đổi mới · Đạo đức xã hội</span></article>
+        <article class="work"><h3>Nỗi buồn chiến tranh</h3><div class="byline">Bảo Ninh · 1990</div>
+          <p><b>Thể loại:</b> Tiểu thuyết.</p><p><b>Nội dung:</b> Người lính Kiên sống cùng ký ức chiến tranh, tình yêu và những mất mát không dễ nguôi.</p><p><b>Bối cảnh:</b> Được viết từ góc nhìn hậu chiến, khi văn học quan tâm sâu hơn đến chấn thương, ký ức và số phận cá nhân.</p><p><b>Giá trị:</b> Cách kể phi tuyến tính, giọng điệu suy tư; mở rộng cách nhìn về chiến tranh và con người sau chiến tranh.</p><p><b>Tác giả:</b> Bảo Ninh (sinh năm 1952), nhà văn từng tham gia quân đội trong chiến tranh.</p><span class="tag">Ký ức · Hậu chiến</span></article>
+        <article class="work"><h3>Cho tôi xin một vé đi tuổi thơ</h3><div class="byline">Nguyễn Nhật Ánh · 2008</div>
+          <p><b>Thể loại:</b> Truyện dài.</p><p><b>Nội dung:</b> Qua hồi ức của nhân vật “tôi”, tác phẩm nhìn lại thế giới trẻ thơ, trò chơi, tình bạn và cách trẻ em lý giải người lớn.</p><p><b>Bối cảnh:</b> Văn học thiếu nhi và tuổi mới lớn đương đại, với nhu cầu gìn giữ ký ức tuổi thơ trong nhịp sống hiện đại.</p><p><b>Giá trị:</b> Giọng kể hóm hỉnh, gần gũi; gợi người đọc suy nghĩ về sự trưởng thành và khả năng nhìn thế giới bằng đôi mắt trẻ thơ.</p><p><b>Tác giả:</b> Nguyễn Nhật Ánh (sinh năm 1955), nhà văn nổi tiếng với các tác phẩm viết cho thiếu nhi và tuổi mới lớn.</p><span class="tag">Tuổi thơ · Hoài niệm</span></article>
+      </div>
+    </section>
+  </div>
+  <aside class="note"><b>Gợi ý đọc văn học theo dòng thời gian:</b> Hãy chú ý cách hình tượng con người thay đổi qua từng giai đoạn: từ con người cộng đồng trong văn học yêu nước, đến cá nhân với khát vọng và bi kịch riêng, rồi đến cái nhìn đa chiều về ký ức và đời sống đương đại.</aside>
+  <p style="text-align:center;color:#68766d;font-size:.88rem">Tư liệu khái quát phục vụ học tập. Niên đại của một số tác phẩm cổ và thông tin về bản thảo có thể còn những cách xác định khác nhau trong nghiên cứu.</p>
+</main>
+<footer><span>DÒNG CHẢY VĂN HỌC VIỆT NAM</span><br>Đọc để hiểu văn chương, hiểu con người và hiểu lịch sử.</footer>
+<script>
+const input=document.getElementById('search');
+input.addEventListener('input',()=>{
+ const q=input.value.trim().toLocaleLowerCase('vi');
+ document.querySelectorAll('.work').forEach(card=>{
+   card.classList.toggle('hidden',q!==''&&!card.innerText.toLocaleLowerCase('vi').includes(q));
+ });
+ document.querySelectorAll('.era').forEach(section=>{
+   const visible=[...section.querySelectorAll('.work')].some(card=>!card.classList.contains('hidden'));
+   section.classList.toggle('hidden',q!==''&&!visible);
+ });
+});
+</script>
+</body>
+</html>'''
 
